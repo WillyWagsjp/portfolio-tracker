@@ -5687,6 +5687,42 @@
           "gain_pct": 99.99
         }
       ]
+    },
+    {
+      "timestamp": "2027-01-01T02:30:35.658010+00:00",
+      "total_value": 15571.15,
+      "total_cost": 8825.0,
+      "total_gain": 6746.15,
+      "total_gain_pct": 76.44,
+      "holdings": [
+        {
+          "ticker": "VOO",
+          "shares": 15,
+          "current_price": 665.01,
+          "cost_basis": 380.0,
+          "value": 9975.15,
+          "gain": 4275.15,
+          "gain_pct": 75.0
+        },
+        {
+          "ticker": "VT",
+          "shares": 15,
+          "current_price": 148.18,
+          "cost_basis": 95.0,
+          "value": 2222.7,
+          "gain": 797.7,
+          "gain_pct": 55.98
+        },
+        {
+          "ticker": "AAPL",
+          "shares": 10,
+          "current_price": 337.33,
+          "cost_basis": 170.0,
+          "value": 3373.3,
+          "gain": 1673.3,
+          "gain_pct": 98.43
+        }
+      ]
     }
   ]
 }
